@@ -1,0 +1,19 @@
+{
+  "model_id": "20025",
+  "name": "Anycubic Kobra S1",
+  "match_names": ["Anycubic Kobra S1", "Kobra S1"],
+  "bed_mm": [250, 250, 250],
+  "limits": {
+    "nozzle_max": 300,
+    "nozzle_min_extrude": 170,
+    "bed_max": 110,
+    "chamber_max": 0
+  },
+  "chamber_heater": false,
+  "fans": {"part": true, "aux": true, "chamber": true},
+  "ace": {"max_units": 2, "slots_per_unit": 4, "head_feeder": false},
+  "print_options": ["auto_leveling", "flow_calibration", "vibration_compensation", "timelapse"],
+  "speed_modes": [1, 2, 3],
+  "light_type": 2,
+  "notes": "Model code 20025 (anycubic_ha_local const.py, Rinkhals). Start macro G9111 bedTemp/extruderTemp (Anycubic and OrcaSlicer profiles). Temperature limits are deliberately conservative: hotend 300 C, bed 110 C."
+}

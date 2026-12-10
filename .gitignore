@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Build output
+build/
+dist/
+*.spec
+
+# Local test work
+tests/fixtures/_work/
+
+# Never commit personal data, logs or credentials
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+identity/
+AnycubicBridge-log*.txt
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

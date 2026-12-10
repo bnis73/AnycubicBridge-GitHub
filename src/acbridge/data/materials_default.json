@@ -1,0 +1,19 @@
+{
+  "_comment": "Starting values for the user's own material profiles. They are editable in the program. Ranges follow common manufacturer data sheets for each material class; always check the label on your own spool.",
+  "profiles": [
+    {"id": "pla", "name": "PLA", "type": "PLA", "nozzle_first": 215, "nozzle_other": 210, "bed_first": 60, "bed_other": 55,
+     "nozzle_range": [190, 230], "bed_range": [45, 65], "chamber": 0, "max_volumetric": 16, "part_fan_pct": 100},
+    {"id": "pla_matte", "name": "PLA Matte", "type": "PLA", "nozzle_first": 220, "nozzle_other": 215, "bed_first": 60, "bed_other": 55,
+     "nozzle_range": [200, 230], "bed_range": [45, 65], "chamber": 0, "max_volumetric": 14, "part_fan_pct": 100},
+    {"id": "pla_hs", "name": "PLA High Speed", "type": "PLA", "nozzle_first": 225, "nozzle_other": 220, "bed_first": 60, "bed_other": 55,
+     "nozzle_range": [200, 240], "bed_range": [45, 65], "chamber": 0, "max_volumetric": 21, "part_fan_pct": 100},
+    {"id": "petg", "name": "PETG", "type": "PETG", "nozzle_first": 240, "nozzle_other": 240, "bed_first": 75, "bed_other": 70,
+     "nozzle_range": [220, 260], "bed_range": [60, 85], "chamber": 0, "max_volumetric": 12, "part_fan_pct": 60},
+    {"id": "abs", "name": "ABS", "type": "ABS", "nozzle_first": 255, "nozzle_other": 260, "bed_first": 95, "bed_other": 95,
+     "nozzle_range": [240, 270], "bed_range": [85, 105], "chamber": 45, "max_volumetric": 16, "part_fan_pct": 30},
+    {"id": "asa", "name": "ASA", "type": "ASA", "nozzle_first": 260, "nozzle_other": 260, "bed_first": 95, "bed_other": 95,
+     "nozzle_range": [240, 275], "bed_range": [85, 105], "chamber": 45, "max_volumetric": 14, "part_fan_pct": 30},
+    {"id": "tpu", "name": "TPU", "type": "TPU", "nozzle_first": 225, "nozzle_other": 225, "bed_first": 45, "bed_other": 40,
+     "nozzle_range": [210, 240], "bed_range": [30, 60], "chamber": 0, "max_volumetric": 3.6, "part_fan_pct": 100}
+  ]
+}

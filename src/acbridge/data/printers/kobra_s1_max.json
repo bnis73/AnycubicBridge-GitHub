@@ -1,0 +1,19 @@
+{
+  "model_id": "20029",
+  "name": "Anycubic Kobra S1 Max",
+  "match_names": ["Anycubic Kobra S1 Max", "Kobra S1 Max"],
+  "bed_mm": [350, 350, 350],
+  "limits": {
+    "nozzle_max": 300,
+    "nozzle_min_extrude": 170,
+    "bed_max": 110,
+    "chamber_max": 65
+  },
+  "chamber_heater": true,
+  "fans": {"part": true, "aux": true, "chamber": true},
+  "ace": {"max_units": 2, "slots_per_unit": 4, "head_feeder": false},
+  "print_options": ["auto_leveling", "flow_calibration", "vibration_compensation", "timelapse"],
+  "speed_modes": [1, 2, 3],
+  "light_type": 2,
+  "notes": "Model code 20029 (validated live on firmware 2.6.9.6 by anycubic_ha_local). Chamber limit 0-65 C from Anycubic Slicer Next's machine table (chamber_temp_limit); M141 is used by Anycubic's own S1 Max end G-code."
+}
